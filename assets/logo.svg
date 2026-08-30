@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="rssGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+  <rect x="16" y="16" width="480" height="480" rx="80" fill="none" stroke="url(#accentGrad)" stroke-width="4" opacity="0.4" />
+
+  <!-- Waybar Mock Frame -->
+  <rect x="64" y="96" width="384" height="64" rx="16" fill="#1e293b" stroke="#334155" stroke-width="2" />
+  <circle cx="96" cy="128" r="8" fill="#ef4444" />
+  <circle cx="120" cy="128" r="8" fill="#f59e0b" />
+  <circle cx="144" cy="128" r="8" fill="#10b981" />
+  <rect x="180" y="112" width="236" height="32" rx="8" fill="#0f172a" stroke="url(#accentGrad)" stroke-width="1.5" />
+
+  <!-- RSS Glow Icon -->
+  <g transform="translate(112, 220)">
+    <!-- Base dot -->
+    <circle cx="48" cy="192" r="28" fill="url(#rssGrad)" filter="url(#glow)" />
+    
+    <!-- Inner Arc -->
+    <path d="M 48,112 A 108,108 0 0,1 156,220" fill="none" stroke="url(#rssGrad)" stroke-width="24" stroke-linecap="round" filter="url(#glow)" />
+    
+    <!-- Outer Arc -->
+    <path d="M 48,32 A 188,188 0 0,1 236,220" fill="none" stroke="url(#rssGrad)" stroke-width="24" stroke-linecap="round" filter="url(#glow)" />
+  </g>
+
+  <!-- AI Pulse Node -->
+  <circle cx="360" cy="380" r="16" fill="#38bdf8" filter="url(#glow)" />
+  <path d="M 360,340 L 360,420 M 320,380 L 400,380" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+</svg>

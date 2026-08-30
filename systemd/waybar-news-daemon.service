@@ -1,0 +1,13 @@
+[Unit]
+Description=Waybar Local News Daemon Ingestion & Processing Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/env python3 %h/.config/waybar-news-daemon/src/news_fetcher.py && /usr/bin/env python3 %h/.config/waybar-news-daemon/src/news_processor.py
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

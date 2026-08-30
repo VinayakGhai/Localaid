@@ -1,0 +1,35 @@
+{
+  "target_district": "YourDistrict",
+  "target_state": "YourState",
+  "target_country": "YourCountry",
+  "output_language": "en",
+  "keywords": [
+    "yourdistrict", "yourtown", "yourcounty", "yourcity"
+  ],
+  "rss_feeds": [
+    {
+      "name": "Local District News",
+      "url": "https://news.google.com/rss/search?q=YourDistrict+YourState&hl=en-IN&gl=IN&ceid=IN:en",
+      "verified_format": true
+    }
+  ],
+  "official_sources": [
+    {
+      "name": "District Administration",
+      "url": "https://yourdistrict.gov.in/press-releases/",
+      "parser": "generic_html"
+    }
+  ],
+  "official_hq_locations": {
+    "District Administration": "District Headquarters, Main Secretariat",
+    "State Disaster Management": "State Capital Office"
+  },
+  "category_classes": {
+    "crime": "news-crime",
+    "weather/disaster": "news-disaster",
+    "local govt": "news-govt",
+    "roads/infra": "news-infra",
+    "festivals": "news-culture",
+    "other": "news-other"
+  }
+}
