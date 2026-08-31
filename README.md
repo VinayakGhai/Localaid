@@ -1,8 +1,10 @@
-# Waybar News Daemon
+# Localaid
 
-![Logo](assets/logo.svg)
+<p align="center">
+  <img src="assets/logo_dark.jpg" alt="Localaid Dark Logo" width="400" />
+</p>
 
-A **privacy‑first**, open‑source news aggregator that runs as a Waybar module. It continuously fetches RSS feeds, resolves locations (restricted to a user‑defined district/city), and displays concise headlines directly in Waybar. The daemon is fully configurable, runs on system boot via `systemd`, and stores data in an anonymized SQLite database under `~/.config/waybar-news-daemon/`.
+A **privacy‑first**, open‑source local news aggregator daemon and Waybar widget. It continuously fetches multi-source RSS feeds, resolves locations, performs zero-cost vector deduplication, and displays real-time headlines with AI harm/injury alert gradient styling directly in Waybar.
 
 ---
 
@@ -18,8 +20,8 @@ A **privacy‑first**, open‑source news aggregator that runs as a Waybar modul
 ## Quick Start
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/waybar-news-daemon.git
-cd waybar-news-daemon
+git clone https://github.com/VinayakGhai/Localaid.git
+cd Localaid
 
 # Create a private .env file from the example and fill in your API keys
 cp .env.example .env
