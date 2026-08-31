@@ -4,13 +4,15 @@
   <img src="assets/logo_dark.jpg" alt="Localaid Dark Logo" width="400" />
 </p>
 
-A **privacy‑first**, open‑source local news aggregator daemon and Waybar widget. It continuously fetches multi-source RSS feeds, resolves locations, performs zero-cost vector deduplication, and displays real-time headlines with AI harm/injury alert gradient styling directly in Waybar.
+> *I just shifted location and wanted a way to stay updated about local news without tracking or clutter.*
+>
+> **Localaid** is a **privacy‑first**, open‑source local news aggregator daemon and Waybar widget. It continuously fetches multi-source RSS feeds, resolves locations, performs zero-cost vector deduplication, and displays real-time headlines with AI harm/injury alert gradient styling directly in Waybar.
 
 ---
 
 ## Features
 - **Zero‑exposure**: All API keys are stored in a `.env.example` template – never committed.
-- **Location‑guarded**: Only news for the configured district (e.g., *Chamba, Himachal Pradesh*) are shown. All other locations are filtered out.
+- **Location‑guarded**: Only news for your configured district (e.g., *YourDistrict, YourState*) are shown. All other locations are filtered out.
 - **Waybar integration**: JSON output consumable by Waybar, with custom CSS styling.
 - **Systemd service**: Starts automatically on boot and restarts on failure.
 - **Extensible**: Pluggable feed list, future GTK pop‑over reader, TTS, and local embeddings.
